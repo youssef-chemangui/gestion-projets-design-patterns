@@ -1,0 +1,65 @@
+
+{
+    "projets": [
+        {
+            "nom": "Site Web",
+            "DateDebut": "2026-01-10",
+            "DateFin": "2026-06-30",
+            "equipes": [
+                {
+                    "nomEquipe": "Equipe Alpha",
+                    "NombreEquipe": 3
+                },
+                {
+                    "nomEquipe": "Equipe Beta",
+                    "NombreEquipe": 2
+                }
+            ],
+            "taches": [
+                {
+                    "intitule": "Maquette",
+                    "duree": 5,
+                    "estTermine": true,
+                    "equipeAffectee": "Equipe Alpha"
+                },
+                {
+                    "intitule": "Développement",
+                    "duree": 20,
+                    "estTermine": false,
+                    "equipeAffectee": "Equipe Alpha"
+                },
+                {
+                    "intitule": "Tests",
+                    "duree": 10,
+                    "estTermine": false,
+                    "equipeAffectee": "Equipe Beta"
+                }
+            ]
+        },
+        {
+            "nom": "Application Mobile",
+            "DateDebut": "2026-03-01",
+            "DateFin": "2026-09-15",
+            "equipes": [
+                {
+                    "nomEquipe": "Equipe Gamma",
+                    "NombreEquipe": 4
+                }
+            ],
+            "taches": [
+                {
+                    "intitule": "Conception",
+                    "duree": 8,
+                    "estTermine": false,
+                    "equipeAffectee": "Equipe Gamma"
+                },
+                {
+                    "intitule": "Réalisation",
+                    "duree": 25,
+                    "estTermine": false,
+                    "equipeAffectee": "Equipe Gamma"
+                }
+            ]
+        }
+    ]
+}

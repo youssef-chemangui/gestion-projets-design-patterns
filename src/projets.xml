@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projets>
+    <projet>
+        <nom>Site Web</nom>
+        <DateDebut>2026-01-10</DateDebut>
+        <DateFin>2026-06-30</DateFin>
+        <equipes>
+            <equipe><nomEquipe>Equipe Alpha</nomEquipe><NombreEquipe>3</NombreEquipe></equipe>
+            <equipe><nomEquipe>Equipe Beta</nomEquipe><NombreEquipe>2</NombreEquipe></equipe>
+        </equipes>
+        <taches>
+            <tache>
+                <intitule>Maquette</intitule>
+                <duree>5</duree>
+                <estTermine>true</estTermine>
+                <equipeAffectee>Equipe Alpha</equipeAffectee>
+            </tache>
+            <tache>
+                <intitule>Développement</intitule>
+                <duree>20</duree>
+                <estTermine>false</estTermine>
+                <equipeAffectee>Equipe Alpha</equipeAffectee>
+            </tache>
+            <tache>
+                <intitule>Tests</intitule>
+                <duree>10</duree>
+                <estTermine>false</estTermine>
+                <equipeAffectee>Equipe Beta</equipeAffectee>
+            </tache>
+        </taches>
+    </projet>
+    <projet>
+        <nom>Application Mobile</nom>
+        <DateDebut>2026-03-01</DateDebut>
+        <DateFin>2026-09-15</DateFin>
+        <equipes>
+            <equipe><nomEquipe>Equipe Gamma</nomEquipe><NombreEquipe>4</NombreEquipe></equipe>
+        </equipes>
+        <taches>
+            <tache>
+                <intitule>Conception</intitule>
+                <duree>8</duree>
+                <estTermine>false</estTermine>
+                <equipeAffectee>Equipe Gamma</equipeAffectee>
+            </tache>
+            <tache>
+                <intitule>Réalisation</intitule>
+                <duree>25</duree>
+                <estTermine>false</estTermine>
+                <equipeAffectee>Equipe Gamma</equipeAffectee>
+            </tache>
+        </taches>
+    </projet>
+</projets>
